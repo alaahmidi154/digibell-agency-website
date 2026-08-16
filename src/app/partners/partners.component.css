@@ -1,0 +1,30 @@
+.partnersec {
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
+
+/* Our Partners section */
+.partners {
+  background-color: #EDBA88;
+}
+
+.our-partners {
+  max-height: 95px;
+  margin: 0 5px;
+  border: none;
+  background-color: transparent;
+  cursor: grab;
+}
+.our-partners:hover {
+  transform: scale(1.3);
+  transition: 0.6s ease;
+}
+
+.partnerr {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}

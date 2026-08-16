@@ -1,0 +1,15 @@
+<div class="services" id="services">
+    <h1 class="title">Our services</h1>
+    <div class="containerr">
+        <div class="container-{{s.variantWord}}" *ngFor="let s of services">
+            <div class="service-{{s.variantWord}}">
+                <div class="title-{{s.variantWord}}">
+                    <h1>{{ s.title }}</h1>
+                </div>
+                <div class="description-{{s.variantWord}}">
+                    <p>{{ s.description }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

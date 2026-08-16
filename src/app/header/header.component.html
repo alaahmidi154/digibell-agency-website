@@ -1,0 +1,45 @@
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#"><img src="assets/images/logodigibell.webp" alt="DigiBell logo"></a>
+        </div>
+        <button class="menu-toggle" [class.open]="isMenuOpen" (click)="toggleMenu()" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul [class.open]="isMenuOpen">
+            <li>
+                <a href="#" class="current" (click)="closeMenu()">Home</a>
+            </li>
+            <li>
+                <a href="#services" (click)="closeMenu()">Services</a>
+            </li>
+            <li>
+                <a href="#contact" (click)="closeMenu()">Contact</a>
+            </li>
+            <li>
+                <a href="#about" (click)="closeMenu()">About Us</a>
+            </li>
+        </ul>
+    </nav>
+    <div class="featurepic">
+        <img src="assets/images/marketing (8).webp" class="feature" alt="Marketing feature">
+    </div>
+
+    <div class="hero">
+        <h1>WE START SUCCESS!</h1>
+        <p>Ready to take your brand to new heights? Let DigiBell guide
+            you through the digital world with smart strategies
+            and impactful marketing solutions tailored just for you!</p>
+        <a href="#contact">
+             <button class="learn-more">
+                <span class="circle" aria-hidden="true">
+                <span class="icon arrow"></span>
+                </span>
+                <span class="button-text">Contact Us!</span>
+            </button>
+        </a>
+    </div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 319"><path fill="#fFFF" fill-opacity="1" d="M0,160L34.3,154.7C68.6,149,137,139,206,160C274.3,181,343,235,411,266.7C480,299,549,309,617,298.7C685.7,288,754,256,823,240C891.4,224,960,224,1029,229.3C1097.1,235,1166,245,1234,256C1302.9,267,1371,277,1406,282.7L1440,288L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+</header>

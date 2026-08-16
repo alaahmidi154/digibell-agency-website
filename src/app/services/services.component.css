@@ -1,0 +1,135 @@
+/* services section */
+.services {
+  animation: appear linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
+
+.containerr {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* shared card shell for all six services */
+.container-one,
+.container-two,
+.container-three,
+.container-four,
+.container-five,
+.container-six {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.395);
+  overflow: hidden;
+  display: inline-block;
+}
+
+.service-one,
+.service-two,
+.service-three,
+.service-four,
+.service-five,
+.service-six {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.title-one,
+.title-two,
+.title-three,
+.title-four,
+.title-five,
+.title-six {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1)
+}
+
+.title-one h1,
+.title-two h1,
+.title-three h1,
+.title-four h1,
+.title-five h1,
+.title-six h1 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  opacity: 1;
+  background: linear-gradient(-45deg, #EE646C 0%, #BC4080 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1)
+}
+
+.description-one,
+.description-two,
+.description-three,
+.description-four,
+.description-five,
+.description-six {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  background: linear-gradient(-45deg, #EE646C 0%, #BC4080 100%);
+  color: #e8e8e8;
+  padding: 20px;
+  line-height: 1.5;
+  border-radius: 5px;
+  pointer-events: none;
+  transform: translateY(-96%);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.description-one p,
+.description-two p,
+.description-three p,
+.description-four p,
+.description-five p,
+.description-six p {
+  font-size: 15px;
+}
+
+.service-one:hover .description-one,
+.service-two:hover .description-two,
+.service-three:hover .description-three,
+.service-four:hover .description-four,
+.service-five:hover .description-five,
+.service-six:hover .description-six {
+  transform: translateY(0);
+}
+
+.service-one:hover .title-one,
+.service-two:hover .title-two,
+.service-three:hover .title-three,
+.service-four:hover .title-four,
+.service-five:hover .title-five,
+.service-six:hover .title-six {
+  transform: translateY(30%);
+}
+
+.service-one:hover .title-one h1,
+.service-two:hover .title-two h1,
+.service-three:hover .title-three h1,
+.service-four:hover .title-four h1,
+.service-five:hover .title-five h1,
+.service-six:hover .title-six h1 {
+  opacity: 0;
+}
