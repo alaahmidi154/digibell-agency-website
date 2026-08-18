@@ -29,7 +29,7 @@ The main goals of this project are to:
 - Organize a frontend project using a scalable structure
 - Deploy a production-ready static website
 
-👩‍💻 Author
+### 👩‍💻 Author
 
 Alaa Hmidi
 
