@@ -35,4 +35,4 @@ The main goals of this project are to:
 
 Alaa Hmidi
 
-[Github](https://github.com/alaahmidi154) · [LinkedIn](www.linkedin.com/in/alaa-hmidi)
+[Github](https://github.com/alaahmidi154) · [LinkedIn](https://www.linkedin.com/in/alaa-hmidi/)
