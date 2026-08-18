@@ -16,3 +16,21 @@ A modern and fully responsive company website designed to showcase the company's
 | Technology | Purpose |
 |---|---|
 | Angular |	Frontend framework |
+
+---
+## 🎯 Project Goals
+
+The main goals of this project are to:
+
+- Create a professional company website
+- Practice responsive web design
+- Build reusable Angular components
+- Improve UI/UX implementation
+- Organize a frontend project using a scalable structure
+- Deploy a production-ready static website
+
+👩‍💻 Author
+
+Alaa Hmidi
+
+[Github](https://github.com/alaahmidi154) · [LinkedIn](www.linkedin.com/in/alaa-hmidi)
