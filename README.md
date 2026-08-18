@@ -31,7 +31,7 @@ The main goals of this project are to:
 
 ---
 
-### 👩‍💻 Author
+## 👩‍💻 Author
 
 Alaa Hmidi
 
