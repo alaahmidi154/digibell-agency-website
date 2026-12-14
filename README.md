@@ -17,7 +17,7 @@
 
 ---
 
-## 📸 Preview
+##  Preview
 
 
 
@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/beab65c5-0e14-4552-90e0-bceb79abe49f
 
 
 
-## ✨ What's on the site
+##  What's on the site
 
 | Section | Content |
 |---|---|
@@ -38,11 +38,11 @@ https://github.com/user-attachments/assets/beab65c5-0e14-4552-90e0-bceb79abe49f
 | **Contact us** | Address, phone numbers and a contact form (company name, e-mail, message) |
 | **Footer** | Social media links |
 
-- **📱 Responsive** on desktop, tablet and mobile
-- **🎨 Brand look:** purple and peach palette with wave-shaped section dividers
-- **⚡ Optimized images** in WebP format
+- ** Responsive** on desktop, tablet and mobile
+- ** Brand look:** purple and peach palette with wave-shaped section dividers
+- ** Optimized images** in WebP format
 
-## 🗂️ Project structure
+##  Project structure
 
 Each section is its own Angular component:
 
@@ -53,14 +53,14 @@ src/app/
 ├── partners/    └── footer/
 ```
 
-## 🎯 What I practised
+##  What I practised
 
 - Turning a company brief into a professional, branded website
 - Structuring an Angular project into reusable components
 - Responsive layouts and decorative SVG/wave sections
 - Building and deploying a production site on GitHub Pages
 
-## 🚀 Run locally
+##  Run locally
 
 ```bash
 git clone https://github.com/alaahmidi154/digibell-agency-website.git
@@ -75,6 +75,6 @@ Deploy to GitHub Pages:
 npm run deploy
 ```
 
-## 👩‍💻 Author
+##  Author
 
 **Alaa Hmidi** · [GitHub](https://github.com/alaahmidi154) · [LinkedIn](https://www.linkedin.com/in/alaa-hmidi/)
