@@ -19,16 +19,11 @@
 
 ## 📸 Preview
 
-<p align="center"><img src="docs/screenshots/home.jpg" width="100%" alt="Home page"/></p>
 
-<details>
-<summary><b>📄 Full page and mobile view</b></summary>
 
-| Full page | Mobile |
-|---|---|
-| <img src="docs/screenshots/full-page.jpg" alt="Full page"/> | <img src="docs/screenshots/mobile.jpg" width="300" alt="Mobile view"/> |
+https://github.com/user-attachments/assets/beab65c5-0e14-4552-90e0-bceb79abe49f
 
-</details>
+
 
 ## ✨ What's on the site
 
